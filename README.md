@@ -1,6 +1,8 @@
 
 # Skills
 
+[![BundleDex](https://bundledex.net/static-badge.svg)](https://bundledex.net)
+
 ## langwiki-okf
 
 从本地文件（PDF/Word/Excel/PPT/Markdown/代码等 16 种格式）或远程 API 生成 OKF（开放知识格式）知识包。
